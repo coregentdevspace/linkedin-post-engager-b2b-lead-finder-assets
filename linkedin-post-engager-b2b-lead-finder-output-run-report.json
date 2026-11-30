@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "1.0",
+  "runStatus": "PARTIAL",
+  "stopReason": null,
+  "processedPosts": 3,
+  "skippedPosts": 1,
+  "failedPosts": 0,
+  "invalidInputs": [],
+  "duplicateInputs": 1,
+  "providerPagesAttempted": 16,
+  "providerCalls": 16,
+  "rawReactions": 138,
+  "rawComments": 150,
+  "duplicateEvidence": 0,
+  "organizationEngagers": 2,
+  "postAuthorComments": 0,
+  "uniqueIdentities": 262,
+  "unresolvedIdentities": 0,
+  "excludedByKeyword": 4,
+  "excludedByProfile": 0,
+  "belowMinScore": 0,
+  "overMaxProspects": 238,
+  "scoredProspects": 258,
+  "qualifiedProspects": 20,
+  "savedProspects": 20,
+  "enrichedProspects": 10,
+  "enrichment": {
+    "requestedTopN": 10,
+    "attempted": 10,
+    "enriched": 10,
+    "noNewData": 0,
+    "failed": 0,
+    "skipped": 0
+  },
+  "chargedEvents": {
+    "prospect-scored": 0,
+    "profile-enriched": 0
+  },
+  "multiEngagerAccounts": 3,
+  "sourceCoverageRate": 0,
+  "sourceCoverageRateDefinition": "Share of requested post-and-engagement-type walks that reached the provider-reported end. Truncated walks hit the page limit; partial ones stopped early.",
+  "incompletePosts": [
+    {
+      "postUrl": "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937",
+      "status": "truncated"
+    },
+    {
+      "postUrl": "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+      "status": "truncated"
+    },
+    {
+      "postUrl": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+      "status": "truncated"
+    }
+  ],
+  "posts": [
+    {
+      "postUrl": "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937",
+      "postId": "7460117180521639937",
+      "input": "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937",
+      "status": "truncated",
+      "reactions": {
+        "status": "truncated",
+        "pagesFetched": 1,
+        "itemsReturned": 44,
+        "newProspects": 44,
+        "reportedTotal": 3416,
+        "reportedPages": 69,
+        "reason": "page limit reached (1 per post and type)"
+      },
+      "comments": {
+        "status": "truncated",
+        "pagesFetched": 1,
+        "itemsReturned": 50,
+        "newProspects": 50,
+        "reportedTotal": 240,
+        "reportedPages": 5,
+        "reason": "page limit reached (1 per post and type)"
+      }
+    },
+    {
+      "postUrl": "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+      "postId": "7457557806024499201",
+      "input": "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+      "status": "truncated",
+      "reactions": {
+        "status": "truncated",
+        "pagesFetched": 1,
+        "itemsReturned": 46,
+        "newProspects": 41,
+        "reportedTotal": 3601,
+        "reportedPages": 73,
+        "reason": "page limit reached (1 per post and type)"
+      },
+      "comments": {
+        "status": "truncated",
+        "pagesFetched": 1,
+        "itemsReturned": 50,
+        "newProspects": 47,
+        "reportedTotal": 322,
+        "reportedPages": 7,
+        "reason": "page limit reached (1 per post and type)"
+      }
+    },
+    {
+      "postUrl": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+      "postId": "7456016232933126144",
+      "input": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+      "status": "truncated",
+      "reactions": {
+        "status": "truncated",
+        "pagesFetched": 1,
+        "itemsReturned": 48,
+        "newProspects": 34,
+        "reportedTotal": 5605,
+        "reportedPages": 113,
+        "reason": "page limit reached (1 per post and type)"
+      },
+      "comments": {
+        "status": "truncated",
+        "pagesFetched": 1,
+        "itemsReturned": 50,
+        "newProspects": 46,
+        "reportedTotal": 259,
+        "reportedPages": 6,
+        "reason": "page limit reached (1 per post and type)"
+      }
+    }
+  ],
+  "scoring": {
+    "scoreVersion": "icp-v1",
+    "criteriaApplied": {
+      "titles": 6,
+      "keywords": 4,
+      "locations": 3,
+      "excludeKeywords": 1,
+      "excludeProfiles": 0
+    },
+    "note": null,
+    "minScore": 0
+  },
+  "economics": {
+    "planTier": "PAID",
+    "harvestapi": {
+      "provider": "harvestapi",
+      "enabled": true,
+      "attempts": 16,
+      "billableCalls": 16,
+      "failedCalls": 0,
+      "retries": 0,
+      "rateLimited": 0,
+      "byEndpoint": {
+        "/linkedin/post-reactions": {
+          "attempts": 3,
+          "billable": 3,
+          "rate": 0.004,
+          "estimatedUsd": 0.012,
+          "reportedUsd": 0.0096,
+          "callsWithReportedCost": 3
+        },
+        "/linkedin/post-comments": {
+          "attempts": 3,
+          "billable": 3,
+          "rate": 0.004,
+          "estimatedUsd": 0.012,
+          "reportedUsd": 0.0096,
+          "callsWithReportedCost": 3
+        },
+        "/linkedin/profile": {
+          "attempts": 10,
+          "billable": 10,
+          "rate": 0.004,
+          "estimatedUsd": 0.04,
+          "reportedUsd": 0.032,
+          "callsWithReportedCost": 10
+        }
+      },
+      "requestCap": 20,
+      "spendCapUsd": 0.5,
+      "stopReason": null,
+      "estimatedUsd": 0.064,
+      "reportedUsd": 0.0512,
+      "callsWithReportedCost": 16,
+      "spentUsdBestKnown": 0.0512,
+      "ratesAreAssumptions": true,
+      "billableCallsPerChargedProspect": 0.8,
+      "usdPer1000ChargedProspects": 2.56,
+      "disabledReason": null,
+      "lastError": null,
+      "note": "Billed to the HarvestAPI pay-as-you-go balance; appears in no Apify run.usage figure."
+    }
+  },
+  "warnings": [],
+  "durationSecs": 8,
+  "finishedAt": "2026-11-30T06:05:11.946Z",
+  "disclaimer": "Engagement shows observed interaction with the supplied posts, not buying intent or consent to contact. Data comes from a third-party provider, not from LinkedIn; no affiliation is implied."
+}
+

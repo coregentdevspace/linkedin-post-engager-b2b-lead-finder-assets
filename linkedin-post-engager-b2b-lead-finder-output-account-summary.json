@@ -1,0 +1,368 @@
+{
+  "schemaVersion": "1.0",
+  "note": "Employers of every identified engager (not only the saved rows), kept when a company has 2+ engagers or a saved prospect. Only saved prospects are listed by key; the rest are counts and roles. Name-only groups are provisional and may merge different companies with the same name. Several engagers at one company is observed interaction, not a verified buying group.",
+  "accounts": [
+    {
+      "accountKey": "employer-name:quadrant-technologies",
+      "companyName": "Quadrant Technologies",
+      "confidence": "unverified_employer_text",
+      "uniqueEngagers": 2,
+      "postsEngaged": 2,
+      "totalObservedActions": 3,
+      "topRoles": [
+        "Solution Specialist",
+        "President"
+      ],
+      "averageProspectScore": 30,
+      "score": 27,
+      "qualification": "multiple_observed_engagers_not_verified_buyer_group",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937"
+      ],
+      "savedProspects": 0,
+      "savedProspectKeys": []
+    },
+    {
+      "accountKey": "employer-name:kore-ai",
+      "companyName": "Kore.ai",
+      "confidence": "unverified_employer_text",
+      "uniqueEngagers": 2,
+      "postsEngaged": 1,
+      "totalObservedActions": 2,
+      "topRoles": [
+        "Forward Deployed Engineer",
+        "CEO/Founder"
+      ],
+      "averageProspectScore": 38,
+      "score": 23,
+      "qualification": "multiple_observed_engagers_not_verified_buyer_group",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAAADtR8oBz6GCSdG9wV80XNI6b2AFsoR3lu4"
+      ]
+    },
+    {
+      "accountKey": "employer-name:microsoft",
+      "companyName": "Microsoft",
+      "confidence": "unverified_employer_text",
+      "uniqueEngagers": 2,
+      "postsEngaged": 1,
+      "totalObservedActions": 2,
+      "topRoles": [
+        "General Manager",
+        "Enterprise Cybersecurity Specialist"
+      ],
+      "averageProspectScore": 3,
+      "score": 13,
+      "qualification": "multiple_observed_engagers_not_verified_buyer_group",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937"
+      ],
+      "savedProspects": 0,
+      "savedProspectKeys": []
+    },
+    {
+      "accountKey": "li-company:105567350",
+      "companyName": "Role®",
+      "confidence": "linkedin_company_id",
+      "uniqueEngagers": 1,
+      "postsEngaged": 3,
+      "totalObservedActions": 3,
+      "topRoles": [
+        "Founder & CEO"
+      ],
+      "averageProspectScore": 80,
+      "score": 36,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+        "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAAAa8RwIBQfCxTv_ajynTrK5MgXdwUxzGH-E"
+      ]
+    },
+    {
+      "accountKey": "li-company:136194154",
+      "companyName": "Aegisora",
+      "confidence": "linkedin_company_id",
+      "uniqueEngagers": 1,
+      "postsEngaged": 2,
+      "totalObservedActions": 2,
+      "topRoles": [
+        "Founder & Core Maintainer"
+      ],
+      "averageProspectScore": 70,
+      "score": 27,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAADbvyJgBf3Ar249pcC-VeHqQgq_u3YGx8Hc"
+      ]
+    },
+    {
+      "accountKey": "li-company:81872839",
+      "companyName": "withRemote",
+      "confidence": "linkedin_company_id",
+      "uniqueEngagers": 1,
+      "postsEngaged": 2,
+      "totalObservedActions": 2,
+      "topRoles": [
+        "Director"
+      ],
+      "averageProspectScore": 64,
+      "score": 25,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAAALEaLIBe7fjTKFeVvN-C3oKfP-_EK93gXE"
+      ]
+    },
+    {
+      "accountKey": "li-company:104042641",
+      "companyName": "APERION",
+      "confidence": "linkedin_company_id",
+      "uniqueEngagers": 1,
+      "postsEngaged": 1,
+      "totalObservedActions": 1,
+      "topRoles": [
+        "CEO & Co-Founder"
+      ],
+      "averageProspectScore": 80,
+      "score": 24,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAABE7BUsBKemtQO2zNrlAYzNq81zN6KsRHpA"
+      ]
+    },
+    {
+      "accountKey": "li-company:108414439",
+      "companyName": "TruVixoo™",
+      "confidence": "linkedin_company_id",
+      "uniqueEngagers": 1,
+      "postsEngaged": 1,
+      "totalObservedActions": 1,
+      "topRoles": [
+        "Co-Founder & CTO"
+      ],
+      "averageProspectScore": 80,
+      "score": 24,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAADFNi38B4_br_ELcgczb5A5tBWo1c--kpkQ"
+      ]
+    },
+    {
+      "accountKey": "li-company:1035",
+      "companyName": "Microsoft",
+      "confidence": "linkedin_company_id",
+      "uniqueEngagers": 1,
+      "postsEngaged": 1,
+      "totalObservedActions": 1,
+      "topRoles": [
+        "Principal Engineer - AI"
+      ],
+      "averageProspectScore": 74,
+      "score": 22,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAAAARbssB-BY0VzbtJNEMnkD8kSRQ6n0dbGY"
+      ]
+    },
+    {
+      "accountKey": "li-company:15189101",
+      "companyName": "Archdesk",
+      "confidence": "linkedin_company_id",
+      "uniqueEngagers": 1,
+      "postsEngaged": 1,
+      "totalObservedActions": 1,
+      "topRoles": [
+        "Chief Technology Officer"
+      ],
+      "averageProspectScore": 65,
+      "score": 20,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAAAcSXeABz0lLbObmVoHjgFlfNtNmAlczewI"
+      ]
+    },
+    {
+      "accountKey": "li-company:79404175",
+      "companyName": "CodeKab",
+      "confidence": "linkedin_company_id",
+      "uniqueEngagers": 1,
+      "postsEngaged": 1,
+      "totalObservedActions": 1,
+      "topRoles": [
+        "Founder"
+      ],
+      "averageProspectScore": 65,
+      "score": 20,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAACfr3yIBrzDZpLag3ITtmkYMl0odj2DNvxI"
+      ]
+    },
+    {
+      "accountKey": "li-company:967005",
+      "companyName": "Dynasafe Technologies, Inc.",
+      "confidence": "linkedin_company_id",
+      "uniqueEngagers": 1,
+      "postsEngaged": 1,
+      "totalObservedActions": 1,
+      "topRoles": [
+        "Hybrid Cloud Infrastructure Dept. Director "
+      ],
+      "averageProspectScore": 65,
+      "score": 20,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAAA_Ae38Bz7keBnhQSQRGMfry0VjZbnt6v8A"
+      ]
+    },
+    {
+      "accountKey": "employer-name:adroitts",
+      "companyName": "adroitts",
+      "confidence": "unverified_employer_text",
+      "uniqueEngagers": 1,
+      "postsEngaged": 1,
+      "totalObservedActions": 1,
+      "topRoles": [
+        "Information Security Prinicpal Architect"
+      ],
+      "averageProspectScore": 59,
+      "score": 18,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAAAIMPngBn0KJAkhScDLZGhBV0xRX_GsJctk"
+      ]
+    },
+    {
+      "accountKey": "employer-name:asanify-ai",
+      "companyName": "Asanify AI",
+      "confidence": "unverified_employer_text",
+      "uniqueEngagers": 1,
+      "postsEngaged": 1,
+      "totalObservedActions": 1,
+      "topRoles": [
+        "Co-Founder & CEO"
+      ],
+      "averageProspectScore": 59,
+      "score": 18,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAAADONAcBHSuNEADwSTUVFhG4iVyVfNfMw8s"
+      ]
+    },
+    {
+      "accountKey": "employer-name:linx-security",
+      "companyName": "Linx Security",
+      "confidence": "unverified_employer_text",
+      "uniqueEngagers": 1,
+      "postsEngaged": 1,
+      "totalObservedActions": 1,
+      "topRoles": [
+        "Co-Founder & CEO"
+      ],
+      "averageProspectScore": 59,
+      "score": 18,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAAACvZlUB10dxJ-tkEXkzZdRLSoDdxfO2eXA"
+      ]
+    },
+    {
+      "accountKey": "employer-name:mr-sharepoint",
+      "companyName": "Mr. SharePoint",
+      "confidence": "unverified_employer_text",
+      "uniqueEngagers": 1,
+      "postsEngaged": 1,
+      "totalObservedActions": 1,
+      "topRoles": [
+        "Founder & Principal Consultant"
+      ],
+      "averageProspectScore": 59,
+      "score": 18,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAAAK6jhUBGqYPguyEJAgfJJYHwr4rl4T5ec4"
+      ]
+    },
+    {
+      "accountKey": "li-company:767863",
+      "companyName": "Inspira Enterprise",
+      "confidence": "linkedin_company_id",
+      "uniqueEngagers": 1,
+      "postsEngaged": 1,
+      "totalObservedActions": 1,
+      "topRoles": [
+        "Director, Cybersecurity GRC"
+      ],
+      "averageProspectScore": 59,
+      "score": 18,
+      "qualification": "single_observed_engager",
+      "evidencePostUrls": [
+        "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144"
+      ],
+      "savedProspects": 1,
+      "savedProspectKeys": [
+        "li:person:ACoAAABt2SwBtSl7ihPGTKFG9PrReDOqgnr75OU"
+      ]
+    }
+  ]
+}
+

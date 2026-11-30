@@ -1,0 +1,1661 @@
+[
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAAa8RwIBQfCxTv_ajynTrK5MgXdwUxzGH-E",
+    "identityConfidence": "stable_id",
+    "name": "Deven Patel",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/devenp/",
+    "headline": "Founder @ Role.com | Real jobs. Real candidates.",
+    "title": "Founder & CEO",
+    "location": "New York City Metropolitan Area",
+    "employer": {
+      "name": "Role®",
+      "linkedinCompanyUrl": "https://www.linkedin.com/company/roleinc/",
+      "domain": null,
+      "identityConfidence": "profile_company_link"
+    },
+    "observedEngagement": {
+      "postCount": 3,
+      "reactionCount": 0,
+      "commentCount": 3,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:04.401Z",
+      "lastObservationAt": "2026-11-30T06:05:07.382Z"
+    },
+    "icp": {
+      "score": 80,
+      "grade": "strong_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 0,
+        "locationFit": 15,
+        "recurrence": 20,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Profile location matches \"United States\"",
+        "Observed engagement on 3 of the supplied posts",
+        "Commented 3 times"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "postId": "7456016232933126144",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7456017865100595200",
+        "commentText": "The OpenClaw and Claude Code discovery piece is the real news here. Most security teams have no idea their developers are running local coding agents on managed devices. That's a huge blind spot getting closed.",
+        "observedAt": "2026-11-30T06:05:07.382Z",
+        "activityAt": "2026-05-01T16:33:05.153Z",
+        "provider": "harvestapi"
+      },
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+        "postId": "7457557806024499201",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7457562470748950528",
+        "commentText": "Most firms bolt agents onto broken processes and call it “transformation.”\n\nFaster broken is still broken.",
+        "observedAt": "2026-11-30T06:05:05.568Z",
+        "activityAt": "2026-05-05T22:50:47.837Z",
+        "provider": "harvestapi"
+      },
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937",
+        "postId": "7460117180521639937",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7460120731893260289",
+        "commentText": "100 agents auditing Windows. Outlook still takes 40 seconds to open.",
+        "observedAt": "2026-11-30T06:05:04.401Z",
+        "activityAt": "2026-05-13T00:16:24.825Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 3,
+    "coverage": {
+      "engagementSourcesCaptured": 3,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": true,
+      "status": "enriched",
+      "fieldsAdded": [
+        "location",
+        "employer",
+        "title"
+      ]
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": "profile-enriched"
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAABE7BUsBKemtQO2zNrlAYzNq81zN6KsRHpA",
+    "identityConfidence": "stable_id",
+    "name": "Craig Alberino",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/craigalberino/",
+    "headline": "Founder & CEO, APERION | Runtime security and governance for AI agents | On-prem control plane for banks, insurers and regulated enterprises",
+    "title": "CEO & Co-Founder",
+    "location": "New York, New York, United States",
+    "employer": {
+      "name": "APERION",
+      "linkedinCompanyUrl": "https://www.linkedin.com/company/aperionhq/",
+      "domain": null,
+      "identityConfidence": "profile_company_link"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:07.382Z",
+      "lastObservationAt": "2026-11-30T06:05:07.382Z"
+    },
+    "icp": {
+      "score": 80,
+      "grade": "strong_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 20,
+        "locationFit": 15,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"AI\", \"Security\"",
+        "Profile location matches \"United States\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "postId": "7456016232933126144",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7459930706719207424",
+        "commentText": "Workflow plane just got bigger.\n\nThe runtime plane (call between agent and model) is the next layer of the same stack.",
+        "observedAt": "2026-11-30T06:05:07.382Z",
+        "activityAt": "2026-05-12T11:41:19.293Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": true,
+      "status": "enriched",
+      "fieldsAdded": [
+        "location",
+        "employer",
+        "title"
+      ]
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": "profile-enriched"
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAADFNi38B4_br_ELcgczb5A5tBWo1c--kpkQ",
+    "identityConfidence": "stable_id",
+    "name": "Abhi Patel",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/abhipatel001/",
+    "headline": "CTO & Co-founder @TruVixoo | Backend architecture, cloud & AI systems | Building scalable SaaS with Node.js, NestJS & Next.js | IIT Patna",
+    "title": "Co-Founder & CTO",
+    "location": "Ahmedabad, Gujarat, India",
+    "employer": {
+      "name": "TruVixoo™",
+      "linkedinCompanyUrl": "https://www.linkedin.com/company/truvixoo/",
+      "domain": null,
+      "identityConfidence": "profile_company_link"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:07.382Z",
+      "lastObservationAt": "2026-11-30T06:05:07.382Z"
+    },
+    "icp": {
+      "score": 80,
+      "grade": "strong_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 20,
+        "locationFit": 15,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"CTO\"",
+        "Observed headline/employer mentions \"AI\", \"Cloud\", \"SaaS\"",
+        "Profile location matches \"India\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "postId": "7456016232933126144",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7456244640606892032",
+        "commentText": "Bringing identity, security, and governance to AI agents is exactly what enterprises need right now - this could set the standard going ahead.",
+        "observedAt": "2026-11-30T06:05:07.382Z",
+        "activityAt": "2026-05-02T07:34:12.647Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": true,
+      "status": "enriched",
+      "fieldsAdded": [
+        "location",
+        "employer",
+        "title"
+      ]
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": "profile-enriched"
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAAARbssB-BY0VzbtJNEMnkD8kSRQ6n0dbGY",
+    "identityConfidence": "stable_id",
+    "name": "Tejaswi Redkar",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/tejaswiredkar/",
+    "headline": "Microsoft | AI | Founder | ex-CEO | ex-CPTO | Engineer",
+    "title": "Principal Engineer - AI",
+    "location": "San Francisco Bay Area",
+    "employer": {
+      "name": "Microsoft",
+      "linkedinCompanyUrl": "https://www.linkedin.com/company/microsoft/",
+      "domain": null,
+      "identityConfidence": "profile_company_link"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:05.568Z",
+      "lastObservationAt": "2026-11-30T06:05:05.568Z"
+    },
+    "icp": {
+      "score": 74,
+      "grade": "strong_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 15,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"AI\"",
+        "Profile location matches \"United States\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+        "postId": "7457557806024499201",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7458722190008418305",
+        "commentText": "Who owns the liability, human or AI agent?",
+        "observedAt": "2026-11-30T06:05:05.568Z",
+        "activityAt": "2026-05-09T03:39:06.456Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": true,
+      "status": "enriched",
+      "fieldsAdded": [
+        "location",
+        "employer",
+        "title"
+      ]
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": "profile-enriched"
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAADbvyJgBf3Ar249pcC-VeHqQgq_u3YGx8Hc",
+    "identityConfidence": "stable_id",
+    "name": "Eray Özer",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/erayoozer",
+    "headline": "Founder & CEO @ Aegisora | Building the trust layer for autonomous AI | Runtime Security & Governance for AI Agents",
+    "title": "Founder & Core Maintainer",
+    "location": "Germany",
+    "employer": {
+      "name": "Aegisora",
+      "linkedinCompanyUrl": "https://www.linkedin.com/company/aegisora/",
+      "domain": null,
+      "identityConfidence": "profile_company_link"
+    },
+    "observedEngagement": {
+      "postCount": 2,
+      "reactionCount": 2,
+      "commentCount": 0,
+      "uniqueTypes": [
+        "reaction"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:03.755Z",
+      "lastObservationAt": "2026-11-30T06:05:06.498Z"
+    },
+    "icp": {
+      "score": 70,
+      "grade": "strong_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 20,
+        "locationFit": 0,
+        "recurrence": 12,
+        "engagementDepth": 3
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"AI\", \"Security\"",
+        "Observed engagement on 2 of the supplied posts",
+        "Reacted to a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "postId": "7456016232933126144",
+        "type": "reaction",
+        "reactionType": "LIKE",
+        "commentId": null,
+        "commentText": null,
+        "observedAt": "2026-11-30T06:05:06.498Z",
+        "activityAt": null,
+        "provider": "harvestapi"
+      },
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+        "postId": "7457557806024499201",
+        "type": "reaction",
+        "reactionType": "LIKE",
+        "commentId": null,
+        "commentText": null,
+        "observedAt": "2026-11-30T06:05:03.755Z",
+        "activityAt": null,
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 2,
+    "coverage": {
+      "engagementSourcesCaptured": 2,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": true,
+      "status": "enriched",
+      "fieldsAdded": [
+        "location",
+        "employer",
+        "title",
+        "publicProfileUrl"
+      ]
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": "profile-enriched"
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAA_Ae38Bz7keBnhQSQRGMfry0VjZbnt6v8A",
+    "identityConfidence": "stable_id",
+    "name": "Chang Johnson",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/chang-johnson-76760774/",
+    "headline": "Hybrid Cloud Director · AI Infrastructure │ GPU Utilization 23%→87% │ 20+ yrs │ Zero Trust, DGX H200, GCP/AWS/On-Prem │ Dynasafe",
+    "title": "Hybrid Cloud Infrastructure Dept. Director ",
+    "location": "Taipei–Keelung Metropolitan area",
+    "employer": {
+      "name": "Dynasafe Technologies, Inc.",
+      "linkedinCompanyUrl": "https://www.linkedin.com/company/dynasafe-technologies-inc./",
+      "domain": null,
+      "identityConfidence": "profile_company_link"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:04.401Z",
+      "lastObservationAt": "2026-11-30T06:05:04.401Z"
+    },
+    "icp": {
+      "score": 65,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 20,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Director\"",
+        "Observed headline/employer mentions \"AI\", \"Cloud\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937",
+        "postId": "7460117180521639937",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7460152663389728768",
+        "commentText": "Actually, we have been fighting a losing battle against time for years.\nAttacks now happen in milliseconds, but our response cycles are still measured in minutes. Or hours if it is a bad day. It is a fundamental mismatch that burns out the best engineers.\nMicrosoft just flipped …",
+        "observedAt": "2026-11-30T06:05:04.401Z",
+        "activityAt": "2026-05-13T02:23:17.887Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": true,
+      "status": "enriched",
+      "fieldsAdded": [
+        "location",
+        "employer",
+        "title"
+      ]
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": "profile-enriched"
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAAcSXeABz0lLbObmVoHjgFlfNtNmAlczewI",
+    "identityConfidence": "stable_id",
+    "name": "Michał Piszczek",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/michalpiszczek/",
+    "headline": "CTO @ Archdesk | FinTech exit | Ex-hacker | Building AI systems that actually work | AI infrastructure · Security Mechanics · Frontier Shifts · SaaS execution | Physics × Economics × Execution",
+    "title": "Chief Technology Officer",
+    "location": "Cracow Metropolitan Area",
+    "employer": {
+      "name": "Archdesk",
+      "linkedinCompanyUrl": "https://www.linkedin.com/company/archdesk/",
+      "domain": null,
+      "identityConfidence": "profile_company_link"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:04.401Z",
+      "lastObservationAt": "2026-11-30T06:05:04.401Z"
+    },
+    "icp": {
+      "score": 65,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 20,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"CTO\"",
+        "Observed headline/employer mentions \"AI\", \"Security\", \"SaaS\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937",
+        "postId": "7460117180521639937",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7460244725317476352",
+        "commentText": "Detection is the demo. Prioritization is the moat. 100 agents finding bugs without a triage spine is just a faster firehose",
+        "observedAt": "2026-11-30T06:05:04.401Z",
+        "activityAt": "2026-05-13T08:29:07.16Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": true,
+      "status": "enriched",
+      "fieldsAdded": [
+        "location",
+        "employer",
+        "title"
+      ]
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": "profile-enriched"
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAACfr3yIBrzDZpLag3ITtmkYMl0odj2DNvxI",
+    "identityConfidence": "stable_id",
+    "name": "Muhammad Ayaz",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/ayazai/",
+    "headline": "Cloud & DevOps Engineer | Full-Stack (Node.js, Next.js, Python) | AI Agents & LLM Apps | Founder, CodeKab | Open to remote",
+    "title": "Founder",
+    "location": "Islāmābād, Pakistan",
+    "employer": {
+      "name": "CodeKab",
+      "linkedinCompanyUrl": "https://www.linkedin.com/company/codekab/",
+      "domain": null,
+      "identityConfidence": "profile_company_link"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:07.382Z",
+      "lastObservationAt": "2026-11-30T06:05:07.382Z"
+    },
+    "icp": {
+      "score": 65,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 20,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"AI\", \"Cloud\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "postId": "7456016232933126144",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7456017794074222592",
+        "commentText": "How will licensing costs be managed for these agentic users? Could this become expensive for companies scaling AI agents company-wide?",
+        "observedAt": "2026-11-30T06:05:07.382Z",
+        "activityAt": "2026-05-01T16:32:48.219Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": true,
+      "status": "enriched",
+      "fieldsAdded": [
+        "location",
+        "employer",
+        "title"
+      ]
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": "profile-enriched"
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAALEaLIBe7fjTKFeVvN-C3oKfP-_EK93gXE",
+    "identityConfidence": "stable_id",
+    "name": "Neel Mehta",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/neelmehta14",
+    "headline": "Tech | AI | Talent | Automotive | Founder + Investor | TEDx Speaker",
+    "title": "Director",
+    "location": "Dubai, United Arab Emirates",
+    "employer": {
+      "name": "withRemote",
+      "linkedinCompanyUrl": "https://www.linkedin.com/company/with-remote/",
+      "domain": null,
+      "identityConfidence": "profile_company_link"
+    },
+    "observedEngagement": {
+      "postCount": 2,
+      "reactionCount": 2,
+      "commentCount": 0,
+      "uniqueTypes": [
+        "reaction"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:03.755Z",
+      "lastObservationAt": "2026-11-30T06:05:06.498Z"
+    },
+    "icp": {
+      "score": 64,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 12,
+        "engagementDepth": 3
+      },
+      "reasons": [
+        "Observed headline/title matches \"Director\"",
+        "Observed headline/employer mentions \"AI\"",
+        "Observed engagement on 2 of the supplied posts",
+        "Reacted to a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "postId": "7456016232933126144",
+        "type": "reaction",
+        "reactionType": "LIKE",
+        "commentId": null,
+        "commentText": null,
+        "observedAt": "2026-11-30T06:05:06.498Z",
+        "activityAt": null,
+        "provider": "harvestapi"
+      },
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+        "postId": "7457557806024499201",
+        "type": "reaction",
+        "reactionType": "LIKE",
+        "commentId": null,
+        "commentText": null,
+        "observedAt": "2026-11-30T06:05:03.755Z",
+        "activityAt": null,
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 2,
+    "coverage": {
+      "engagementSourcesCaptured": 2,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": true,
+      "status": "enriched",
+      "fieldsAdded": [
+        "location",
+        "employer",
+        "title",
+        "publicProfileUrl"
+      ]
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": "profile-enriched"
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAABt2SwBtSl7ihPGTKFG9PrReDOqgnr75OU",
+    "identityConfidence": "stable_id",
+    "name": "Khwaja Naveed",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/khwajanaveed/",
+    "headline": "Director, Cybersecurity GRC @ Inspira Enterprise | Cyber Advisory: Risk Assurance · GRC · TPRM · Privacy · Resilience · AI Governance | ServiceNow IRM, Agentic AI & Now Assist Certified | CISSP CISM CISA CRISC CDPSE",
+    "title": "Director, Cybersecurity GRC",
+    "location": "Riyadh, Saudi Arabia",
+    "employer": {
+      "name": "Inspira Enterprise",
+      "linkedinCompanyUrl": "https://www.linkedin.com/company/inspiraenterprise/",
+      "domain": null,
+      "identityConfidence": "profile_company_link"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:07.382Z",
+      "lastObservationAt": "2026-11-30T06:05:07.382Z"
+    },
+    "icp": {
+      "score": 59,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Director\"",
+        "Observed headline/employer mentions \"AI\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "postId": "7456016232933126144",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7456103678681251840",
+        "commentText": "Bringing enterprise-grade governance and identity controls to AI agents is exactly the right move. Most organizations are already struggling to govern human access at scale, so extending those same controls to autonomous agents before they proliferate is far smarter than retrofi…",
+        "observedAt": "2026-11-30T06:05:07.382Z",
+        "activityAt": "2026-05-01T22:14:04.706Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": true,
+      "status": "enriched",
+      "fieldsAdded": [
+        "location",
+        "employer",
+        "title"
+      ]
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": "profile-enriched"
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAAC5glABrsg4fLwgF1g4Ju0DKSogcbzLPFI",
+    "identityConfidence": "stable_id",
+    "name": "Dennis Pang",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/dennispang/",
+    "headline": "Marketing Strategist & Agency Founder | AI Fintech Co-Founder | Social Media | SEO/SEM | Media Relations | Fractional CMO | Content Creator",
+    "title": null,
+    "location": null,
+    "employer": null,
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:05.568Z",
+      "lastObservationAt": "2026-11-30T06:05:05.568Z"
+    },
+    "icp": {
+      "score": 59,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"AI\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "location unknown (not in reaction/comment data; use profile lookups)",
+        "engaged with only one of the supplied posts",
+        "employer not stated",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+        "postId": "7457557806024499201",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7460500528851054592",
+        "commentText": "The idea of expanding human agency while AI handles more execution stands out to me. I notice the emphasis on redesigning workflows rather than simply automating existing tasks.",
+        "observedAt": "2026-11-30T06:05:05.568Z",
+        "activityAt": "2026-05-14T01:25:35.476Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": false,
+      "status": "not_requested",
+      "fieldsAdded": []
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": null
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAACvZlUB10dxJ-tkEXkzZdRLSoDdxfO2eXA",
+    "identityConfidence": "stable_id",
+    "name": "Israel Duanis",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/israel-duanis/",
+    "headline": "Co-Founder & CEO at Linx Security",
+    "title": "Co-Founder & CEO",
+    "location": null,
+    "employer": {
+      "name": "Linx Security",
+      "linkedinCompanyUrl": null,
+      "domain": null,
+      "identityConfidence": "headline_only"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:04.401Z",
+      "lastObservationAt": "2026-11-30T06:05:04.401Z"
+    },
+    "icp": {
+      "score": 59,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"Security\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "location unknown (not in reaction/comment data; use profile lookups)",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937",
+        "postId": "7460117180521639937",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7460417743368970241",
+        "commentText": "A hundred agents auditing code is impressive. The harder question is how those agents are authenticated, scoped, and revoked once their job is done. Every agent is an identity. Every identity is a potential blast radius. Enterprises will get the productivity from systems like th…",
+        "observedAt": "2026-11-30T06:05:04.401Z",
+        "activityAt": "2026-05-13T19:56:37.88Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": false,
+      "status": "not_requested",
+      "fieldsAdded": []
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": null
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAADONAcBHSuNEADwSTUVFhG4iVyVfNfMw8s",
+    "identityConfidence": "stable_id",
+    "name": "Priyom Sarkar",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/priyomsarkar/",
+    "headline": "Co-Founder & CEO @ Asanify AI | Global HR, Payroll & EOR | Amateur Runner",
+    "title": "Co-Founder & CEO",
+    "location": null,
+    "employer": {
+      "name": "Asanify AI",
+      "linkedinCompanyUrl": null,
+      "domain": null,
+      "identityConfidence": "headline_only"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:05.568Z",
+      "lastObservationAt": "2026-11-30T06:05:05.568Z"
+    },
+    "icp": {
+      "score": 59,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"AI\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "location unknown (not in reaction/comment data; use profile lookups)",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+        "postId": "7457557806024499201",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7458813626708078592",
+        "commentText": "The reconceptualize-work line sounds abstract until you try to ship an agent inside a real org chart, because most enterprise org structures assume work is owned by roles, not by workflows. We see this on the HR Tech side, the agentic deployments actually sticking in 2026 are th…",
+        "observedAt": "2026-11-30T06:05:05.568Z",
+        "activityAt": "2026-05-09T09:42:26.663Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": false,
+      "status": "not_requested",
+      "fieldsAdded": []
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": null
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAADtR8oBz6GCSdG9wV80XNI6b2AFsoR3lu4",
+    "identityConfidence": "stable_id",
+    "name": "Raj Koneru",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/rajkonerufl/",
+    "headline": "CEO/Founder at Kore.ai",
+    "title": "CEO/Founder",
+    "location": null,
+    "employer": {
+      "name": "Kore.ai",
+      "linkedinCompanyUrl": null,
+      "domain": null,
+      "identityConfidence": "headline_only"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:07.382Z",
+      "lastObservationAt": "2026-11-30T06:05:07.382Z"
+    },
+    "icp": {
+      "score": 59,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"AI\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "location unknown (not in reaction/comment data; use profile lookups)",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "postId": "7456016232933126144",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7456282417801277440",
+        "commentText": "It's great to see Satya give Kore.ai such a big shoutout!  We're deeply integrated into Microsoft Agent 365.  Read how Agent 365 and Kore are delivering identity, security, and governance to enterprises scaling AI.  🚀",
+        "observedAt": "2026-11-30T06:05:07.382Z",
+        "activityAt": "2026-05-02T10:04:19.433Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": false,
+      "status": "not_requested",
+      "fieldsAdded": []
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": null
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAAGrt-8Bqs7yxGeeAL0BPiq7ZxKXYCfI4NQ",
+    "identityConfidence": "stable_id",
+    "name": "Avi S.",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/avijits/",
+    "headline": "Hands-on CTO | AI-Native Builder | Product & Engineering Leader",
+    "title": null,
+    "location": null,
+    "employer": null,
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:05.568Z",
+      "lastObservationAt": "2026-11-30T06:05:05.568Z"
+    },
+    "icp": {
+      "score": 59,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"CTO\"",
+        "Observed headline/employer mentions \"AI\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "location unknown (not in reaction/comment data; use profile lookups)",
+        "engaged with only one of the supplied posts",
+        "employer not stated",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+        "postId": "7457557806024499201",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7459254005106413568",
+        "commentText": "It's an interesting shift which I feel help both human agencies, companies to fully unlock values",
+        "observedAt": "2026-11-30T06:05:05.568Z",
+        "activityAt": "2026-05-10T14:52:21.055Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": false,
+      "status": "not_requested",
+      "fieldsAdded": []
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": null
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAAHRvtwBS2Xx8vnxndvY8XX2529uMVg3eKA",
+    "identityConfidence": "stable_id",
+    "name": "Chichi O.",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/chichiokparaimpactbridge/",
+    "headline": "Before you hire the person, figure out the work.™ I help founders decide what needs a person, AI, or no hire, then make the hire land | Founder, Impact Bridge | SPHR | Ex-Goldman Sachs, Amazon | Colossians 3:23",
+    "title": null,
+    "location": null,
+    "employer": null,
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:04.401Z",
+      "lastObservationAt": "2026-11-30T06:05:04.401Z"
+    },
+    "icp": {
+      "score": 59,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"AI\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "location unknown (not in reaction/comment data; use profile lookups)",
+        "engaged with only one of the supplied posts",
+        "employer not stated",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937",
+        "postId": "7460117180521639937",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7460886287349211136",
+        "commentText": "The bigger implication is speed. Cybersecurity has always been a race between detection and exploitation, and agentic systems could massively compress the time between identifying a weakness and fixing it.",
+        "observedAt": "2026-11-30T06:05:04.401Z",
+        "activityAt": "2026-05-15T02:58:27.469Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": false,
+      "status": "not_requested",
+      "fieldsAdded": []
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": null
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAAIMPngBn0KJAkhScDLZGhBV0xRX_GsJctk",
+    "identityConfidence": "stable_id",
+    "name": "Anand Lingaraj",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/anand-lingaraj-53460ab/",
+    "headline": "Founder - Cybrium | Information Security Prinicpal Architect at adroitts",
+    "title": "Information Security Prinicpal Architect",
+    "location": null,
+    "employer": {
+      "name": "adroitts",
+      "linkedinCompanyUrl": null,
+      "domain": null,
+      "identityConfidence": "headline_only"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:04.401Z",
+      "lastObservationAt": "2026-11-30T06:05:04.401Z"
+    },
+    "icp": {
+      "score": 59,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"Security\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "location unknown (not in reaction/comment data; use profile lookups)",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937",
+        "postId": "7460117180521639937",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7460888290976702464",
+        "commentText": "\"If AI writes buggy code, why trust AI to find the bugs?\" - It takes an AI village to debug an AI.",
+        "observedAt": "2026-11-30T06:05:04.401Z",
+        "activityAt": "2026-05-15T03:06:25.171Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": false,
+      "status": "not_requested",
+      "fieldsAdded": []
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": null
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAAK6jhUBGqYPguyEJAgfJJYHwr4rl4T5ec4",
+    "identityConfidence": "stable_id",
+    "name": "Ryan Clark, MBA",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/mrsharepoint/",
+    "headline": "Founder & Principal Consultant at Mr. SharePoint | Enterprise Microsoft Solution Architect | Microsoft MVP | Microsoft 365, SharePoint, Power Platform, Microsoft Graph, AI & Governance",
+    "title": "Founder & Principal Consultant",
+    "location": null,
+    "employer": {
+      "name": "Mr. SharePoint",
+      "linkedinCompanyUrl": null,
+      "domain": null,
+      "identityConfidence": "headline_only"
+    },
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:07.382Z",
+      "lastObservationAt": "2026-11-30T06:05:07.382Z"
+    },
+    "icp": {
+      "score": 59,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"AI\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "location unknown (not in reaction/comment data; use profile lookups)",
+        "engaged with only one of the supplied posts",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_microsoft-agent-365-now-generally-available-activity-7456016232933126144",
+        "postId": "7456016232933126144",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7458930048281268224",
+        "commentText": "Extending the existing identity and governance stack to agents is the only way this scales without becoming a security nightmare in 18 months. Curious how the licensing model shakes out for agents that span multiple tenants.",
+        "observedAt": "2026-11-30T06:05:07.382Z",
+        "activityAt": "2026-05-09T17:25:03.729Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": false,
+      "status": "not_requested",
+      "fieldsAdded": []
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": null
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAALGsNQBWSdk4PX-vEO2TsPhpHBAXKzc_uU",
+    "identityConfidence": "stable_id",
+    "name": "Rakesh Nemade",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/rakeshnemade-healthtech/",
+    "headline": "Senior VP & India Operations Head | AI/ML, Data, Full-Stack Dev | Healthcare Interoperability, NLP, OCR, CPOE | Enterprise-Scale Platforms | HIPAA/GDPR/SOC2 Compliant | GPU Infrastructure |",
+    "title": null,
+    "location": null,
+    "employer": null,
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:04.401Z",
+      "lastObservationAt": "2026-11-30T06:05:04.401Z"
+    },
+    "icp": {
+      "score": 59,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"VP\"",
+        "Observed headline/employer mentions \"AI\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "location unknown (not in reaction/comment data; use profile lookups)",
+        "engaged with only one of the supplied posts",
+        "employer not stated",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_defense-at-ai-speed-microsofts-new-multi-model-activity-7460117180521639937",
+        "postId": "7460117180521639937",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7461329764532891648",
+        "commentText": "Impressive advancement multi-agent AI security systems are redefining proactive vulnerability discovery at scale.",
+        "observedAt": "2026-11-30T06:05:04.401Z",
+        "activityAt": "2026-05-16T08:20:40.669Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": false,
+      "status": "not_requested",
+      "fieldsAdded": []
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": null
+    }
+  },
+  {
+    "recordType": "prospect",
+    "schemaVersion": "1.0",
+    "prospectKey": "li:person:ACoAAAN3JGsBerVWpQY1Roa24-KmbePXGwmUOYM",
+    "identityConfidence": "stable_id",
+    "name": "Rajesh Rai",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/mrrajeshrai/",
+    "headline": "Founder and CEO, ExpertOps AI",
+    "title": null,
+    "location": null,
+    "employer": null,
+    "observedEngagement": {
+      "postCount": 1,
+      "reactionCount": 0,
+      "commentCount": 1,
+      "uniqueTypes": [
+        "comment"
+      ],
+      "firstObservationAt": "2026-11-30T06:05:05.568Z",
+      "lastObservationAt": "2026-11-30T06:05:05.568Z"
+    },
+    "icp": {
+      "score": 59,
+      "grade": "potential_fit",
+      "breakdown": {
+        "roleFit": 35,
+        "keywordFit": 14,
+        "locationFit": 0,
+        "recurrence": 0,
+        "engagementDepth": 10
+      },
+      "reasons": [
+        "Observed headline/title matches \"Founder\"",
+        "Observed headline/employer mentions \"AI\"",
+        "Commented on a supplied post"
+      ],
+      "missingEvidence": [
+        "company industry not verified",
+        "location unknown (not in reaction/comment data; use profile lookups)",
+        "engaged with only one of the supplied posts",
+        "employer not stated",
+        "post topic not independently assessed"
+      ],
+      "isQualified": true,
+      "scoreVersion": "icp-v1"
+    },
+    "sourceEvidence": [
+      {
+        "postUrl": "https://www.linkedin.com/posts/satyanadella_agents-human-agency-and-the-opportunity-activity-7457557806024499201",
+        "postId": "7457557806024499201",
+        "type": "comment",
+        "reactionType": null,
+        "commentId": "7457700248778465280",
+        "commentText": "Good insights. Agree, the shift ahead is not people simply using AI tools, but enterprises redesigning themselves around AI-executed, human-governed operations. My belief is that we are slowly moving toward an always-on economy where enterprises can no longer depend on people ma…",
+        "observedAt": "2026-11-30T06:05:05.568Z",
+        "activityAt": "2026-05-06T07:58:16.68Z",
+        "provider": "harvestapi"
+      }
+    ],
+    "evidenceTruncated": false,
+    "evidenceTotal": 1,
+    "coverage": {
+      "engagementSourcesCaptured": 1,
+      "sourcePostsAttempted": 3,
+      "partial": true
+    },
+    "enrichment": {
+      "requested": false,
+      "status": "not_requested",
+      "fieldsAdded": []
+    },
+    "billing": {
+      "event": "prospect-scored",
+      "enrichmentEvent": null
+    }
+  }
+]
